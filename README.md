@@ -1,6 +1,9 @@
+<<<<<<< HEAD
 # 💬 Wee - Real-Time Chat Platform
 
 A modern, production-ready real-time chat application with notifications, built with React, Node.js, MongoDB, and Socket.IO.
+
+Wee blends premium messaging polish with real-time performance. Ultra-low latency, waveform voice notes, and presence cues make updates feel human yet precise. Media sharing is instant, group controls stay intuitive, and enterprise security keeps every exchange confident. Teams align faster, share richer context, and feel supported end to end more.
 
 ![Wee Logo](https://via.placeholder.com/200x200?text=Wee)
 
@@ -314,4 +317,3 @@ For support, email support@example.com or create an issue in the repository.
 ---
 
 Built with ❤️ using React, Node.js, and Socket.IO
-
